@@ -1,0 +1,8 @@
+# Ambiente virtual e caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# O dataset é lido direto da URL e NÃO deve ser versionado (> 100 MB)
+*.csv
+!resultados/*.csv
